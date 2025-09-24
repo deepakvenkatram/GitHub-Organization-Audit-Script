@@ -51,11 +51,11 @@ This file contains multiple sheets with repository details, collaborators, and o
 
 # Benefits
 
-## Automate GitHub org audits to track repository configurations and user access.
+Automate GitHub org audits to track repository configurations and user access.
 
-## Quickly spot any unauthorized changes or permission discrepancies.
+Quickly spot any unauthorized changes or permission discrepancies.
 
-## Generate shareable, structured reports to improve team transparency and security posture.
+Generate shareable, structured reports to improve team transparency and security posture.
 
 ## Feel free to contribute or raise issues if you find improvements or bugs. 🚀
 
